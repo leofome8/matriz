@@ -1,0 +1,114 @@
+{
+  "Gestão de Emissões de Gases de Efeito Estufa": {
+    "categoria": "Ambiental",
+    "impacto_negocio": 8.5,
+    "importancia_stakeholders": 8.5,
+    "frequencia": "Alta",
+    "risco": "Alto"
+  },
+  "Qualidade da Água e Recursos Hídricos": {
+    "categoria": "Ambiental",
+    "impacto_negocio": 7.5,
+    "importancia_stakeholders": 8.0,
+    "frequencia": "Média",
+    "risco": "Alto"
+  },
+  "Gestão de Resíduos e Economia Circular": {
+    "categoria": "Ambiental",
+    "impacto_negocio": 7.5,
+    "importancia_stakeholders": 7.5,
+    "frequencia": "Média",
+    "risco": "Médio-Alto"
+  },
+  "Biodiversidade e Ecossistemas": {
+    "categoria": "Ambiental",
+    "impacto_negocio": 6.5,
+    "importancia_stakeholders": 7.0,
+    "frequencia": "Média",
+    "risco": "Médio"
+  },
+  "Mudanças Climáticas e Resiliência": {
+    "categoria": "Ambiental",
+    "impacto_negocio": 8.5,
+    "importancia_stakeholders": 8.5,
+    "frequencia": "Alta",
+    "risco": "Alto"
+  },
+  "Saúde e Segurança Ocupacional": {
+    "categoria": "Social",
+    "impacto_negocio": 9.5,
+    "importancia_stakeholders": 9.0,
+    "frequencia": "Altíssima",
+    "risco": "Altíssimo"
+  },
+  "Educação, Capacitação e Desenvolvimento": {
+    "categoria": "Social",
+    "impacto_negocio": 8.0,
+    "importancia_stakeholders": 7.5,
+    "frequencia": "Alta",
+    "risco": "Alto"
+  },
+  "Diversidade, Equidade e Inclusão": {
+    "categoria": "Social",
+    "impacto_negocio": 7.0,
+    "importancia_stakeholders": 8.0,
+    "frequencia": "Média",
+    "risco": "Médio-Alto"
+  },
+  "Direitos Humanos e Trabalho Justo": {
+    "categoria": "Social",
+    "impacto_negocio": 7.5,
+    "importancia_stakeholders": 8.5,
+    "frequencia": "Média",
+    "risco": "Médio-Alto"
+  },
+  "Relacionamento com Comunidades": {
+    "categoria": "Social",
+    "impacto_negocio": 6.5,
+    "importancia_stakeholders": 7.0,
+    "frequencia": "Média",
+    "risco": "Médio"
+  },
+  "Ética e Integridade Corporativa": {
+    "categoria": "Governança",
+    "impacto_negocio": 8.5,
+    "importancia_stakeholders": 8.5,
+    "frequencia": "Alta",
+    "risco": "Alto"
+  },
+  "Conformidade e Compliance": {
+    "categoria": "Governança",
+    "impacto_negocio": 8.5,
+    "importancia_stakeholders": 8.0,
+    "frequencia": "Alta",
+    "risco": "Alto"
+  },
+  "Transparência e Reporte": {
+    "categoria": "Governança",
+    "impacto_negocio": 7.5,
+    "importancia_stakeholders": 8.5,
+    "frequencia": "Alta",
+    "risco": "Médio-Alto"
+  },
+  "Qualidade e Integridade de Dados": {
+    "categoria": "Governança",
+    "impacto_negocio": 9.0,
+    "importancia_stakeholders": 8.5,
+    "frequencia": "Altíssima",
+    "risco": "Altíssimo"
+  },
+  "Inovação e Transformação Digital": {
+    "categoria": "Governança",
+    "impacto_negocio": 7.5,
+    "importancia_stakeholders": 7.0,
+    "frequencia": "Média-Alta",
+    "risco": "Médio"
+  },
+  "Gestão de Riscos": {
+    "categoria": "Governança",
+    "impacto_negocio": 8.0,
+    "importancia_stakeholders": 7.5,
+    "frequencia": "Alta",
+    "risco": "Alto"
+  }
+}
